@@ -8,4 +8,4 @@ If you just want the latest development version of df-ai, you can [download an a
    ```
    add_subdirectory(df-ai)
    ```
-4. [Continue compiling DFHack as normal, using the steps given in the DFHack documentation.](https://dfhack.readthedocs.io/en/stable/docs/Compile.html)
+4. Continue compiling DFHack as normal, using [the steps given in the DFHack documentation](https://dfhack.readthedocs.io/en/stable/docs/Compile.html).
