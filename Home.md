@@ -16,8 +16,9 @@ Welcome to the df-ai wiki!
 - **population.cpp** - Assigns citizens bedrooms, drafts citizens into the military, handles trading, sends the military to attack enemies, and writes down how many die.
 - **plan.cpp** - Manages the building of rooms and furniture.
   - **room.cpp** - The data structures that represent rooms and furniture.
-  - **plan\_blueprint.cpp** - Hard-coded floor plan layout functions.
   - **blueprint.cpp** - Handles [[blueprint-based floor plan generation|Blueprints]].
+  - **plan\_priorities.cpp** - The priority system that determines which room to build next.
+  - **plan\_legacy.cpp** - Hard-coded floor plan layout from older versions.
 - **camera.cpp** - Decides how often to watch dwarves pick mushrooms instead of watching a giant cave spider eat half the fortress.
 - **embark.cpp** - Picks a location to start the fortress, which *usually* isn't in the middle of a volcano. Also handles generating worlds and automatically restarting after [fun](https://dwarffortresswiki.org/Fun).
 - **stocks.cpp** - Tracks the number of various important supplies, like socks, and assigns dwarves to make more socks if there aren't enough. Also decides what we are willing to trade for materials to make more socks.
