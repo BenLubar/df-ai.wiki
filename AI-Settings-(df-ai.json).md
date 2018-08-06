@@ -11,7 +11,7 @@
 
 # Settings
 
-| Command | Description |
+| Parameter | Description |
 | --- | --- |
 | `camera` | `true` or `false`: Should the AI automatically follow dwarves it thinks are interesting?<br><br>Default: `"camera" : true` |
 | `cancel_announce` | How many job cancellation notices to show.<br>`0`: none<br>`1`: some<br>`2`: most<br>`3`: all<br><br>Default: ``"cancel_announce" : 0`` |
