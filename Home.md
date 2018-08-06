@@ -6,7 +6,7 @@ Welcome to the df-ai wiki!
 
 - **df-ai.cpp** - Connects df-ai to DFHack. Implements the `ai` command and the `enable/disable/load/unload df-ai` commands.
 - **ai.cpp** - How the modules communicate with each other. Also implements some helpers such as a few functions that generate descriptions of units, jobs, and items.
-- **config.cpp** - Handles loading and saving of `dfhack-config/df-ai.json`.
+- **config.cpp** - Handles loading and saving of [`dfhack-config/df-ai.json`](https://github.com/BenLubar/df-ai/wiki/AI-Settings-(df-ai.json)).
 - **event\_manager.cpp** - The event system, with three modes: update (which triggers every few frames), state change (which triggers when the current screen changes or when the world ends), and exclusive (which locks out all the other update and state change event listeners until it's done).
 - **hooks.cpp** - Implementation of [[lockstep|Lockstep]] mode. Does some pretty scary things like rewriting the "get current time" function for the entire process.
 - **weblegends.cpp** - Support for viewing the AI's current state over the internet using [weblegends](https://github.com/BenLubar/weblegends).
